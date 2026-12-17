@@ -1,0 +1,13 @@
+
+
+transaction_id,customer_id,product,quantity,price,region
+1001,C001,Laptop,2,750,Texas
+1002,C002,Mobile,1,500,California
+1003,C003,Tablet,3,300,Florida
+1004,C004,Monitor,2,200,New York
+1005,C005,Keyboard,5,50,Texas
+1006,C006,Mouse,4,25,California
+1007,C007,Laptop,1,750,Florida
+1008,C008,Tablet,2,300,Texas
+1009,C009,Mobile,2,500,New York
+1010,C010,Monitor,1,200,California
