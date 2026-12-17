@@ -59,3 +59,9 @@ python -m pytest tests/ -v
 ## GitHub
 
 https://github.com/Chandanagoud30/automated-data-pipeline-analytics
+
+## Project Screenshots
+
+### Sales Analytics Dashboard
+
+![Sales Analytics Dashboard](screenshots/dashboard.png)
